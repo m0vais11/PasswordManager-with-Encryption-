@@ -1,0 +1,4 @@
+@import "tailwindcss";
+
+/* Enable class-based dark mode so useTheme can toggle it */
+@variant dark (&:where(.dark, .dark *));
